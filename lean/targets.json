@@ -24,6 +24,30 @@
           "value": "这一判据适用于任意有限字母表，通过后继字母的像以及相继反同态对不动词的作用来刻画周期性。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty initial prefix and zero offset are permitted. A period must be positive. Every directive operation in the recurrence and the two tests uses an index of at least one.",
+        "correspondence": {
+          "conclusion": "The word has a positive pure period exactly when a single finite offset makes both the next-letter image equality and the successive fixed-word transport hold.",
+          "correspondence": "The four hypotheses precede the parenthesized equivalence. Finite-word letter images use singletons and the two tail conditions use the same offset and positive relative indices.",
+          "definitions": "Finite words are lists, antimorphisms reverse concatenation and are involutions, and each closure is a shortest fixed extension. Normalization covers every prefix fixed by any such map.",
+          "hypotheses": "The alphabet is finite, every directive map satisfies the two laws, the stages are successive closures and prefixes, every fixed prefix occurs at a stage, and the infinite word uses every alphabet letter.",
+          "reviewer": "site-review-A3lZ7GjDH31MAy7ELWge1PiZClf_Wws-yibndyLvcxA",
+          "scope": "The target covers the original periodicity characterization for each normalized directive and credits the later formal proof separately. The questions about effective normalization have their own source locations.",
+          "source_statement": "Conjecture Twenty-Nine in Section Six of the first arXiv version characterizes periodicity of a d-ary generalized pseudostandard word by two conditions on a normalized directive."
+        },
+        "dependencies": "The target uses Mathlib for lists, finite types, surjectivity and periodicity. The later proof uses the fixed Trureturing theorem and its supporting definitions.",
+        "domains": "The alphabet is any finite type. Infinite words use natural positions, finite words use lists, directive tail indices are positive, and offsets are natural numbers.",
+        "evidence": {
+          "audit_sha256": "6a897f8d0ed3546c3ef4385921290961f7c407d5903be3472f726d3abcfdd93a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "26f65f0c8353e843369b51f84c86ee01c67635f0c4a6cbc99f5d00175aaa429d"
+        },
+        "nonvacuity": "A single-letter alphabet with a constant word, constant letter directive and reversal yields every prefix by successive closures and satisfies both sides.",
+        "preparer": "site-publication-6ec674c2cdaf775b08200cf32e701ddd42d8b6c2",
+        "reviewer": "site-review-A3lZ7GjDH31MAy7ELWge1PiZClf_Wws-yibndyLvcxA",
+        "source_sha256": "9c99be347ab1ae80dd2151d79cfde032700f8634c417dd5d716f171d655dae1a",
+        "target_digest": "5b39773ead5f24b070d51dab46d49aa6858e8443ad00c03a42a0653e1e3d8ff5"
+      },
       "source": {
         "authors": [
           "Josef Florian",
@@ -35,7 +59,7 @@
         "revision": "6ec674c2cdaf775b08200cf32e701ddd42d8b6c2",
         "sha256": "9c99be347ab1ae80dd2151d79cfde032700f8634c417dd5d716f171d655dae1a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5b39773ead5f24b070d51dab46d49aa6858e8443ad00c03a42a0653e1e3d8ff5"
     }
   }
