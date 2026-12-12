@@ -39,4 +39,5 @@ def wishpool_target_prop : Prop :=
     FlorianDvorakova.Generates δ Θ u W →
     FlorianDvorakova.IsNormalized u W →
     Function.Surjective u →
-    (∃ p, 0 < p ∧ Function.Periodic u p) ↔ ∃ k, FlorianDvorakova.TailConditions δ Θ k
+    ((∃ p, 0 < p ∧ Function.Periodic u p) ↔
+      ∃ k, FlorianDvorakova.TailConditions δ Θ k)

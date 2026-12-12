@@ -24,6 +24,32 @@ Josef Florian and Ľubomíra Dvořáková, On periodicity of generalized pseudos
 
 Here $A^*$ is the set of all finite words over $A$, with concatenation and the empty word $\varepsilon$. An involutory antimorphism $\vartheta$ satisfies $\vartheta(vw)=\vartheta(w)\vartheta(v)$ and $\vartheta(\vartheta(w))=w$ for all finite words $v,w$. Its action on a letter means its action on the corresponding one-letter word. The $\vartheta$-palindromic closure $x^\vartheta$ is the shortest finite word fixed by $\vartheta$ that has $x$ as a prefix. Each $w_n$ is a prefix of $u$.
 
+## Source attribution
+
+Authors: Josef Florian, Ľubomíra Dvořáková
+
+Location: arXiv v1, §6, Conjecture 29, printed pp. 20–21. The statement begins on p. 20 and both tail conditions are completed on p. 21.
+
+Florian and Dvořáková established the binary and ternary periodicity criteria in Theorems 11 and 17. TrureTuring proves the arbitrary finite-alphabet equivalence in the second conjunct of D5.S1.Words.Palindromes.GeneralizedPseudostandardPeriodicity.result at 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5. The first conjunct proves existence of a normalized directive for the same generated word.
+
+Previous manuscript commit: `70179de7a7bba9359c976dce5b6220ff352921f5`
+
+## 中文题面
+
+设 $A$ 是含 $d$ 个字母的有限字母表。对每个 $i\ge1$，取字母 $\delta_i\in A$ 和 $A^*$ 上的一个对合反同态 $\vartheta_i$。设无限词 $u$ 由指令双序列 $(\Delta,\Theta)=((\delta_i)_{i\ge1},(\vartheta_i)_{i\ge1})$ 通过以下闭包递推生成
+$$
+w_0=\varepsilon,\qquad w_{n+1}=(w_n\delta_{n+1})^{\vartheta_{n+1}}\qquad(n\ge 0).
+$$
+假设这个指令双序列已归一化，即凡是被 $A^*$ 上某个对合反同态固定的 $u$ 的前缀，都出现在 $(w_n)_{n\ge0}$ 中。另假设 $A$ 的每个字母都在 $u$ 中出现。
+
+猜想断言，$u$ 是纯周期的，即存在整数 $p\ge1$ 使得对每个 $n\ge0$ 都有 $u_{n+p}=u_n$，当且仅当存在共同的整数偏移 $k\ge0$，使得下列两条都成立。
+
+1. 对所有整数 $i,j\ge1$，
+   $$
+   \vartheta_{k+i}(\delta_{k+i+1})=\vartheta_{k+j}(\delta_{k+j+1}).
+   $$
+2. 对每个整数 $i\ge1$ 和每个 $w\in A^*$，若 $\vartheta_{k+i}(w)=w$，则 $\vartheta_{k+i+1}(w)$ 被 $\vartheta_{k+i+2}$ 固定。
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
