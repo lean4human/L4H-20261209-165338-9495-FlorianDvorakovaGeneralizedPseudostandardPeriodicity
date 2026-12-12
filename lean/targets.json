@@ -32,11 +32,11 @@
         "locator": "arXiv v1, §6, Conjecture 29, printed pp. 20–21. The statement begins on p. 20 and both tail conditions are completed on p. 21.",
         "path": "README.md",
         "prior_credit": "Florian and Dvořáková established the binary and ternary periodicity criteria in Theorems 11 and 17. TrureTuring proves the arbitrary finite-alphabet equivalence in the second conjunct of D5.S1.Words.Palindromes.GeneralizedPseudostandardPeriodicity.result at 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5. The first conjunct proves existence of a normalized directive for the same generated word.",
-        "revision": "70179de7a7bba9359c976dce5b6220ff352921f5",
-        "sha256": "844d4e4f8497a2e3cc491c53e723c668ba543c0d40f5fa65a5b41d8fc58ce788"
+        "revision": "6ec674c2cdaf775b08200cf32e701ddd42d8b6c2",
+        "sha256": "9c99be347ab1ae80dd2151d79cfde032700f8634c417dd5d716f171d655dae1a"
       },
       "state": "preparing",
-      "target_digest": "339817d74cb223142b2d81ae7f91c5d2c045daaa2f431ebf09094457337c331b"
+      "target_digest": "5b39773ead5f24b070d51dab46d49aa6858e8443ad00c03a42a0653e1e3d8ff5"
     }
   }
 }
